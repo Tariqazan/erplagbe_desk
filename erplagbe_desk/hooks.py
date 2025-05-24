@@ -26,7 +26,9 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/erplagbe_desk/css/erplagbe_desk.css"
-# app_include_js = "/assets/erplagbe_desk/js/erplagbe_desk.js"
+app_include_js =[
+    "/assets/erplagbe_desk/js/sidebar.js"
+]
 
 # include js, css files in header of web template
 # web_include_css = "/assets/erplagbe_desk/css/erplagbe_desk.css"
@@ -169,9 +171,9 @@ app_license = "mit"
 # Overriding Methods
 # ------------------------------
 #
-# override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "erplagbe_desk.event.get_events"
-# }
+override_whitelisted_methods = {
+	"frappe.desk.desktop.get_workspace_sidebar_items": "erplagbe_desk.api.v1.desk.get_sidebar_items"
+}
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
@@ -237,3 +239,5 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+boot_session = "erplagbe_desk.boot.boot_session"

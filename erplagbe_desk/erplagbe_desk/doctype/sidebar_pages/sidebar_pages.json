@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{label}",
+ "creation": "2025-05-17 10:58:27.558532",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "link_type",
+  "doc_view",
+  "link_to",
+  "url",
+  "column_break_oeln",
+  "label",
+  "parent1",
+  "icon",
+  "section_break_pdqk",
+  "roles"
+ ],
+ "fields": [
+  {
+   "fieldname": "url",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "URL"
+  },
+  {
+   "fieldname": "parent1",
+   "fieldtype": "Link",
+   "label": "Parent",
+   "options": "Sidebar Pages"
+  },
+  {
+   "fieldname": "section_break_pdqk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "roles",
+   "fieldtype": "Table",
+   "label": "Roles",
+   "options": "Has Role"
+  },
+  {
+   "fieldname": "icon",
+   "fieldtype": "Icon",
+   "label": "Icon"
+  },
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label"
+  },
+  {
+   "fieldname": "column_break_oeln",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "link_to",
+   "fieldtype": "Dynamic Link",
+   "label": "Link To",
+   "options": "link_type"
+  },
+  {
+   "fieldname": "link_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "\nDocType\nPage\nReport\nDashboard"
+  },
+  {
+   "fieldname": "doc_view",
+   "fieldtype": "Select",
+   "label": "Doc View",
+   "options": "List\nNew"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-24 13:36:30.979989",
+ "modified_by": "Administrator",
+ "module": "Erplagbe Desk",
+ "name": "Sidebar Pages",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
