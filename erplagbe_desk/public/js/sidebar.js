@@ -863,15 +863,15 @@ frappe.ui.Sidebar.prototype.make_dom = function() {
         const routeName = currentPath.split('/').pop();
         // First reset all active states
         $('.sidebar-item, .submenu-item').removeClass('active');
-        // Set active states based on URL
+
+        let found = false;
+
+        // 1. Try exact match first
         $('.sidebar-link, .submenu-item a').each(function() {
+            if (found) return;
             const href = $(this).attr('href');
             if (!href || href === '#') return;
-            const isMatch =
-                currentPath === href ||
-                currentPath.includes(href) ||
-                (routeName && href.includes(routeName));
-            if (isMatch) {
+            if (currentPath === href) {
                 $(this).parent().addClass('active');
                 // If it's a submenu item, also activate closest parent .sidebar-item only
                 if ($(this).parent().hasClass('submenu-item')) {
@@ -882,38 +882,87 @@ frappe.ui.Sidebar.prototype.make_dom = function() {
                         $(this).parent().closest('.sidebar-link.has-dropdown').attr('aria-expanded', 'true');
                     }
                 }
+                found = true;
+                return false;
             }
         });
-        // Handle dashboard/home page separately
-        if (currentPath === '/app' || currentPath === '/app/' || currentPath.includes('/app/home')) {
-            $('a.sidebar-link[href="/app/home"]').parent().addClass('active');
+
+        // 2. Try startsWith match if no exact match
+        if (!found) {
+            $('.sidebar-link, .submenu-item a').each(function() {
+                if (found) return;
+                const href = $(this).attr('href');
+                if (!href || href === '#') return;
+                if (currentPath.startsWith(href)) {
+                    $(this).parent().addClass('active');
+                    if ($(this).parent().hasClass('submenu-item')) {
+                        $(this).parent().closest('.sidebar-item').addClass('active');
+                        if (!$('.custom-sidebar').hasClass('collapsed')) {
+                            $(this).parent().closest('.submenu').show();
+                            $(this).parent().closest('.sidebar-link.has-dropdown').attr('aria-expanded', 'true');
+                        }
+                    }
+                    found = true;
+                    return false;
+                }
+            });
         }
-        // Fallback: If no items are active and we're in a module, try to match by module name
-        if ($('.sidebar-item.active, .submenu-item.active').length === 0) {
+
+        // 3. Fallback: Try includes routeName if still nothing is active
+        if (!found && routeName) {
+            $('.sidebar-link, .submenu-item a').each(function() {
+                if (found) return;
+                const href = $(this).attr('href');
+                if (!href || href === '#') return;
+                if (href.includes(routeName)) {
+                    $(this).parent().addClass('active');
+                    if ($(this).parent().hasClass('submenu-item')) {
+                        $(this).parent().closest('.sidebar-item').addClass('active');
+                        if (!$('.custom-sidebar').hasClass('collapsed')) {
+                            $(this).parent().closest('.submenu').show();
+                            $(this).parent().closest('.sidebar-link.has-dropdown').attr('aria-expanded', 'true');
+                        }
+                    }
+                    found = true;
+                    return false;
+                }
+            });
+        }
+
+        // 4. Handle dashboard/home page separately
+        if (!found && (currentPath === '/app' || currentPath === '/app/' || currentPath.includes('/app/home'))) {
+            const $home = $('a.sidebar-link[href="/app/home"]');
+            $home.parent().addClass('active');
+            found = true;
+        }
+
+        // 5. Fallback: If no items are active and we're in a module, try to match by module name
+        if (!found) {
             const moduleName = currentPath.split('/')[2];
             if (moduleName) {
                 $('.sidebar-link, .submenu-item a').each(function() {
+                    if (found) return;
                     const href = $(this).attr('href');
                     if (href && href.includes(moduleName)) {
                         $(this).parent().addClass('active');
                         if ($(this).parent().hasClass('submenu-item')) {
                             $(this).parent().closest('.sidebar-item').addClass('active');
-                            // Only open the submenu if sidebar is not collapsed
                             if (!$('.custom-sidebar').hasClass('collapsed')) {
                                 $(this).parent().closest('.submenu').show();
                                 $(this).parent().closest('.sidebar-link.has-dropdown').attr('aria-expanded', 'true');
                             }
                         }
+                        found = true;
                         return false;
                     }
                 });
             }
         }
-        // If still nothing is active, set the first sidebar-item as active (but do not open its submenu in collapsed mode)
-        if ($('.sidebar-item.active, .submenu-item.active').length === 0) {
+
+        // 6. If still nothing is active, set the first sidebar-item as active (but do not open its submenu in collapsed mode)
+        if (!$('.sidebar-item.active, .submenu-item.active').length) {
             const $firstSidebarItem = $('.custom-sidebar .sidebar-item').first();
             $firstSidebarItem.addClass('active');
-            // Only open the submenu if sidebar is not collapsed and it has a submenu
             if (!$('.custom-sidebar').hasClass('collapsed')) {
                 const $submenu = $firstSidebarItem.find('> .submenu');
                 if ($submenu.length) {
