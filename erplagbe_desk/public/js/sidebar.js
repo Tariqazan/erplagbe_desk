@@ -389,7 +389,7 @@ frappe.ui.Sidebar.prototype.make_dom = function() {
                     position: absolute;
                     left: -6px;
                     top: 15px;
-                    width: 0;
+                    width: 0; 
                     border-top: 6px solid transparent;
                     border-bottom: 6px solid transparent;
                     border-right: 6px solid var(--sidebar-bg);
