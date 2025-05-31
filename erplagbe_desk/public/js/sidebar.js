@@ -7,8 +7,8 @@ frappe.ui.Sidebar.prototype.make_dom = function() {
     this.wrapper = $(frappe.render_template("sidebar")).prependTo("body");
     this.app_switcher_dropdown = $(
         frappe.render_template("apps_switcher", {
-            app_logo_url: frappe.boot.app_data[0].app_logo_url,
-            app_title: __(frappe.boot.app_data[0].app_title),
+            app_logo_url: frappe.boot.app_logo_url,
+            app_title: __(frappe.boot.app_name),
         })
     ).prependTo(this.wrapper.find(".body-sidebar"));
 
