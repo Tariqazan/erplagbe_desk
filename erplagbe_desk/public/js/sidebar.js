@@ -482,8 +482,8 @@ frappe.ui.Sidebar.prototype.make_dom = function() {
     let sidebarHtml = `
         <div class="custom-sidebar">
             <div class="sidebar-header">
-                <img src="${frappe.boot.app_data[0].app_logo_url}" alt="Logo">
-                <span>${__(frappe.boot.app_data[0].app_title)}</span>
+                <img src="${frappe.boot.app_logo_url}" alt="Logo">
+                <span>${__(frappe.boot.app_name)}</span>
                 <button class="sidebar-toggle" aria-label="Toggle sidebar">
                     ${frappe.utils.icon('menu', 'sm')}
                 </button>
