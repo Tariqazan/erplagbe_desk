@@ -4,15 +4,3 @@
 
 [post_model_sync]
 # Patches added in this section will be executed after doctypes are migrated
-
-import os
-from erplagbe_desk.erplagbe_desk.doctype.sidebar_pages.sidebar_pages import SidebarPages
-
-# Ensure the JSON file exists in the doctype folder
-current_dir = os.path.dirname(os.path.abspath(__file__))
-json_path = os.path.join(current_dir, "doctype", "sidebar_pages", "sidebar_pages_data.json")
-
-if os.path.exists(json_path):
-    SidebarPages.update_from_json()
-else:
-    frappe.log_error("Sidebar pages JSON file not found for migration", "Sidebar Pages Migration Error") 

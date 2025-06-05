@@ -90,6 +90,8 @@ app_include_js =[
 # before_install = "erplagbe_desk.install.before_install"
 # after_install = "erplagbe_desk.install.after_install"
 
+after_migrate = "erplagbe_desk.migrate.after_migrate.sidebar_pages"
+
 # Uninstallation
 # ------------
 
