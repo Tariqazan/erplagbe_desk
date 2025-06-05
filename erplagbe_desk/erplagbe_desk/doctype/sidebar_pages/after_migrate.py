@@ -4,11 +4,13 @@ import frappe
 
 
 @frappe.whitelist()
-def sidebar_pages():
+def after_migrate():
+		print("sidebar_pages")
 		"""Update database from JSON file during migration"""
 		try:
 			# Get the JSON file path from the doctype folder
 			current_dir = os.path.dirname(os.path.abspath(__file__))
+			print(current_dir)
 			json_path = os.path.join(current_dir, "sidebar_pages_data.json")
 			
 			if not os.path.exists(json_path):

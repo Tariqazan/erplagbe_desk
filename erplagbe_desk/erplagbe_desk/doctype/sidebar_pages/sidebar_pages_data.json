@@ -9,12 +9,12 @@
     "doc_view": "List",
     "link_to": "Item-wise Sales History",
     "roles": [
-      "Administrator",
-      "Stock User",
-      "Maintenance User",
-      "Accounts User",
+      "Sales User",
       "Sales Manager",
-      "Sales User"
+      "Accounts User",
+      "Maintenance User",
+      "Stock User",
+      "Administrator"
     ]
   },
   {
@@ -27,10 +27,10 @@
     "doc_view": "List",
     "link_to": "Item-wise Purchase History",
     "roles": [
-      "Administrator",
-      "Purchase User",
+      "Stock User",
       "Purchase Manager",
-      "Stock User"
+      "Purchase User",
+      "Administrator"
     ]
   },
   {
@@ -43,10 +43,10 @@
     "doc_view": "List",
     "link_to": "Item Balance (Simple)",
     "roles": [
-      "Administrator",
-      "Stock User",
+      "Purchase User",
       "Sales User",
-      "Purchase User"
+      "Stock User",
+      "Administrator"
     ]
   },
   {
@@ -59,9 +59,9 @@
     "doc_view": "List",
     "link_to": "Stock Balance",
     "roles": [
-      "Administrator",
+      "Stock User",
       "Accounts Manager",
-      "Stock User"
+      "Administrator"
     ]
   },
   {
@@ -74,9 +74,9 @@
     "doc_view": "List",
     "link_to": "Stock Balance",
     "roles": [
-      "Administrator",
+      "Stock User",
       "Accounts Manager",
-      "Stock User"
+      "Administrator"
     ]
   },
   {
@@ -89,15 +89,15 @@
     "doc_view": "List",
     "link_to": "Stock Ageing",
     "roles": [
-      "Administrator",
-      "Sales User",
-      "Item Manager",
-      "Stock Manager",
-      "Maintenance User",
-      "Purchase User",
-      "Accounts User",
+      "Stock User",
       "Manufacturing User",
-      "Stock User"
+      "Accounts User",
+      "Purchase User",
+      "Maintenance User",
+      "Stock Manager",
+      "Item Manager",
+      "Sales User",
+      "Administrator"
     ]
   },
   {
@@ -225,11 +225,11 @@
     "doc_view": "List",
     "link_to": "Purchase Invoice Trends",
     "roles": [
-      "Administrator",
-      "Accounts User",
-      "Purchase User",
+      "Auditor",
       "Accounts Manager",
-      "Auditor"
+      "Purchase User",
+      "Accounts User",
+      "Administrator"
     ]
   },
   {
@@ -242,9 +242,9 @@
     "doc_view": "List",
     "link_to": "Sales Invoice Trends",
     "roles": [
-      "Administrator",
+      "Accounts Manager",
       "Accounts User",
-      "Accounts Manager"
+      "Administrator"
     ]
   },
   {
@@ -257,10 +257,10 @@
     "doc_view": "List",
     "link_to": "Profit and Loss Statement",
     "roles": [
-      "Administrator",
-      "Accounts Manager",
+      "Accounts User",
       "Auditor",
-      "Accounts User"
+      "Accounts Manager",
+      "Administrator"
     ]
   },
   {
@@ -273,10 +273,10 @@
     "doc_view": "List",
     "link_to": "Cash Flow",
     "roles": [
-      "Administrator",
-      "Accounts Manager",
+      "Auditor",
       "Accounts User",
-      "Auditor"
+      "Accounts Manager",
+      "Administrator"
     ]
   },
   {
@@ -289,10 +289,10 @@
     "doc_view": "List",
     "link_to": "Balance Sheet",
     "roles": [
-      "Administrator",
-      "Auditor",
+      "Accounts User",
       "Accounts Manager",
-      "Accounts User"
+      "Auditor",
+      "Administrator"
     ]
   },
   {
@@ -305,9 +305,9 @@
     "doc_view": "List",
     "link_to": "Supplier Ledger Summary",
     "roles": [
-      "Administrator",
+      "Accounts User",
       "Accounts Manager",
-      "Accounts User"
+      "Administrator"
     ]
   },
   {
@@ -320,9 +320,9 @@
     "doc_view": "List",
     "link_to": "Customer Ledger Summary",
     "roles": [
-      "Administrator",
+      "Accounts User",
       "Accounts Manager",
-      "Accounts User"
+      "Administrator"
     ]
   },
   {
@@ -335,9 +335,9 @@
     "doc_view": "List",
     "link_to": "Accounts Receivable",
     "roles": [
-      "Administrator",
+      "Accounts User",
       "Accounts Manager",
-      "Accounts User"
+      "Administrator"
     ]
   },
   {
@@ -350,11 +350,11 @@
     "doc_view": "List",
     "link_to": "Accounts Payable",
     "roles": [
-      "Administrator",
-      "Accounts User",
-      "Auditor",
+      "Accounts Manager",
       "Purchase User",
-      "Accounts Manager"
+      "Auditor",
+      "Accounts User",
+      "Administrator"
     ]
   },
   {
@@ -367,10 +367,10 @@
     "doc_view": "List",
     "link_to": "Trial Balance (Simple)",
     "roles": [
-      "Administrator",
-      "Accounts Manager",
+      "Auditor",
       "Accounts User",
-      "Auditor"
+      "Accounts Manager",
+      "Administrator"
     ]
   },
   {
@@ -383,10 +383,10 @@
     "doc_view": "List",
     "link_to": "General Ledger",
     "roles": [
-      "Administrator",
-      "Auditor",
+      "Accounts User",
       "Accounts Manager",
-      "Accounts User"
+      "Auditor",
+      "Administrator"
     ]
   },
   {
