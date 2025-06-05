@@ -18,7 +18,8 @@ function route_generator(frm) {
     let item = {
         type: frm.doc.link_type, 
         name: frm.doc.link_to,
-        doc_view: frm.doc.doc_view
+        doc_view: frm.doc.doc_view,
+        is_query_report: frm.doc.link_type === "Report" ? true : false
     }
     let url = frappe.utils.generate_route(item);
     frm.set_value("url", url);
