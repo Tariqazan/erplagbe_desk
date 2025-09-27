@@ -26,9 +26,7 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/erplagbe_desk/css/erplagbe_desk.css"
-app_include_js =[
-    "/assets/erplagbe_desk/js/sidebar.js"
-]
+app_include_js = ["/assets/erplagbe_desk/js/sidebar.js"]
 
 # include js, css files in header of web template
 # web_include_css = "/assets/erplagbe_desk/css/erplagbe_desk.css"
@@ -90,7 +88,7 @@ app_include_js =[
 # before_install = "erplagbe_desk.install.before_install"
 # after_install = "erplagbe_desk.install.after_install"
 
-after_migrate = "erplagbe_desk.erplagbe_desk.doctype.sidebar_pages.after_migrate.after_migrate"
+# after_migrate = "erplagbe_desk.erplagbe_desk.doctype.sidebar_pages.after_migrate.after_migrate"
 
 # Uninstallation
 # ------------
@@ -174,7 +172,7 @@ after_migrate = "erplagbe_desk.erplagbe_desk.doctype.sidebar_pages.after_migrate
 # ------------------------------
 #
 override_whitelisted_methods = {
-	"frappe.desk.desktop.get_workspace_sidebar_items": "erplagbe_desk.api.v1.desk.get_sidebar_items"
+    "frappe.desk.desktop.get_workspace_sidebar_items": "erplagbe_desk.api.v1.desk.get_sidebar_items"
 }
 #
 # each overriding function accepts a `data` argument;

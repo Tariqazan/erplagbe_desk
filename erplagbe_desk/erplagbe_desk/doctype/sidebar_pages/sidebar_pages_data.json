@@ -1,574 +1,398 @@
 [
   {
-    "name": "Item-wise Sales History",
-    "label": "Item-wise Sales History",
-    "url": "/app/query-report/Item-wise Sales History",
+    "name": "Roaster",
+    "label": "Roaster",
+    "url": "/hr/roster/",
     "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
+    "parent1": "Attendance",
+    "link_type": "",
     "doc_view": "List",
-    "link_to": "Item-wise Sales History",
-    "roles": [
-      "Sales User",
-      "Sales Manager",
-      "Accounts User",
-      "Maintenance User",
-      "Stock User",
-      "Administrator"
-    ]
+    "link_to": null,
+    "roles": []
   },
   {
-    "name": "Item-wise Purchase History",
-    "label": "Item-wise Purchase History",
-    "url": "/app/query-report/Item-wise Purchase History",
+    "name": "Salary Structure",
+    "label": "Salary Structure",
+    "url": "/app/salary-structure/view/list",
     "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Item-wise Purchase History",
-    "roles": [
-      "Stock User",
-      "Purchase Manager",
-      "Purchase User",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Item Balance (Simple)",
-    "label": "Item Balance (Simple)",
-    "url": "/app/query-report/Item Balance (Simple)",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Item Balance (Simple)",
-    "roles": [
-      "Purchase User",
-      "Sales User",
-      "Stock User",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Stock Ledger",
-    "label": "Stock Balance",
-    "url": "/app/query-report/Stock Balance",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Stock Balance",
-    "roles": [
-      "Stock User",
-      "Accounts Manager",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Stock Balance",
-    "label": "Stock Balance",
-    "url": "/app/query-report/Stock Balance",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Stock Balance",
-    "roles": [
-      "Stock User",
-      "Accounts Manager",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Stock Ageing",
-    "label": "Stock Ageing",
-    "url": "/app/query-report/Stock Ageing",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Stock Ageing",
-    "roles": [
-      "Stock User",
-      "Manufacturing User",
-      "Accounts User",
-      "Purchase User",
-      "Maintenance User",
-      "Stock Manager",
-      "Item Manager",
-      "Sales User",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Item Group",
-    "label": "Item Group",
-    "url": "/app/item-group/view/list",
-    "icon": null,
-    "parent1": "Master",
+    "parent1": "Payroll",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Item Group",
-    "roles": [
-      "Administrator"
-    ]
+    "link_to": "Salary Structure",
+    "roles": []
   },
   {
-    "name": "Item Attribute",
-    "label": "Item Attribute",
-    "url": "/app/item-attribute/view/list",
+    "name": "Salary Component",
+    "label": "Salary Component",
+    "url": "/app/salary-component/view/list",
     "icon": null,
-    "parent1": "Master",
+    "parent1": "Payroll",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Item Attribute",
-    "roles": [
-      "Administrator"
-    ]
+    "link_to": "Salary Component",
+    "roles": []
   },
   {
-    "name": "Stock Entry",
-    "label": "Stock Entry",
-    "url": "/app/stock-entry/view/list",
+    "name": "Bulk Salary Structure Assignment",
+    "label": "Bulk Salary Structure Assignment",
+    "url": "/app/bulk-salary-structure-assignment",
     "icon": null,
-    "parent1": "Stock",
+    "parent1": "Payroll",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Stock Entry",
-    "roles": [
-      "Administrator"
-    ]
+    "link_to": "Bulk Salary Structure Assignment",
+    "roles": []
+  },
+  {
+    "name": "Payroll Entry",
+    "label": "Payroll Entry",
+    "url": "/app/payroll-entry/view/list",
+    "icon": null,
+    "parent1": "Payroll",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Payroll Entry",
+    "roles": []
+  },
+  {
+    "name": "Salary Slip",
+    "label": "Salary Slip",
+    "url": "/app/salary-slip/view/list",
+    "icon": null,
+    "parent1": "Payroll",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Salary Slip",
+    "roles": []
+  },
+  {
+    "name": "Employee",
+    "label": "Employee",
+    "url": "/app/employee/view/list",
+    "icon": null,
+    "parent1": "HR Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Employee",
+    "roles": []
+  },
+  {
+    "name": "Employee Attendance Tool",
+    "label": "Employee Attendance Tool",
+    "url": "/app/employee-attendance-tool",
+    "icon": null,
+    "parent1": "Attendance",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Employee Attendance Tool",
+    "roles": []
+  },
+  {
+    "name": "Attendance List",
+    "label": "Attendance List",
+    "url": "/app/attendance/view/list",
+    "icon": null,
+    "parent1": "Attendance",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Attendance",
+    "roles": []
+  },
+  {
+    "name": "Employee Checkin",
+    "label": "Employee Checkin",
+    "url": "/app/employee-checkin/view/list",
+    "icon": null,
+    "parent1": "Attendance",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Employee Checkin",
+    "roles": []
+  },
+  {
+    "name": "Shift Assignment Tool",
+    "label": "Shift Assignment Tool",
+    "url": "/app/shift-assignment-tool",
+    "icon": null,
+    "parent1": "Attendance",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Shift Assignment Tool",
+    "roles": []
+  },
+  {
+    "name": "Shift Assignment",
+    "label": "Shift Assignment",
+    "url": "/app/shift-assignment/view/list",
+    "icon": null,
+    "parent1": "Attendance",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Shift Assignment",
+    "roles": []
+  },
+  {
+    "name": "Leave Application",
+    "label": "Leave Application",
+    "url": "/app/leave-application/view/list",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Leave Application",
+    "roles": []
+  },
+  {
+    "name": "Leave Allocation",
+    "label": "Leave Allocation",
+    "url": "/app/leave-allocation/view/list",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Leave Allocation",
+    "roles": []
+  },
+  {
+    "name": "Holiday List",
+    "label": "Holiday List",
+    "url": "/app/holiday-list/view/list",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Holiday List",
+    "roles": []
+  },
+  {
+    "name": "Loan Application",
+    "label": "Loan Application",
+    "url": "/app/loan-application/view/list",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Loan Application",
+    "roles": []
+  },
+  {
+    "name": "Loan Disbursement",
+    "label": "Loan Disbursement",
+    "url": "/app/loan-disbursement/view/list",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Loan Disbursement",
+    "roles": []
+  },
+  {
+    "name": "Loan Repayment",
+    "label": "Loan Repayment",
+    "url": "/app/loan-repayment/view/list",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Loan Repayment",
+    "roles": []
+  },
+  {
+    "name": "Loan List",
+    "label": "Loan List",
+    "url": "/app/loan/view/list",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Loan",
+    "roles": []
   },
   {
     "name": "Item",
     "label": "Item",
     "url": "/app/item/view/list",
     "icon": null,
-    "parent1": "Stock",
+    "parent1": "Purchase Management",
     "link_type": "DocType",
     "doc_view": "List",
     "link_to": "Item",
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Stock",
-    "label": "Stock",
-    "url": "#",
-    "icon": null,
-    "parent1": null,
-    "link_type": "",
-    "doc_view": "List",
-    "link_to": null,
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Sales Dashboard",
-    "label": "Dashboard",
-    "url": "/app/dashboard-view/Selling",
-    "icon": null,
-    "parent1": "Sales",
-    "link_type": "Dashboard",
-    "doc_view": "List",
-    "link_to": "Selling",
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Customer",
-    "label": "Customer",
-    "url": "/app/customer/view/list",
-    "icon": null,
-    "parent1": "Sales",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Customer",
-    "roles": [
-      "Administrator"
-    ]
+    "roles": []
   },
   {
     "name": "Supplier",
     "label": "Supplier",
     "url": "/app/supplier/view/list",
     "icon": null,
-    "parent1": "Purchase",
+    "parent1": "Purchase Management",
     "link_type": "DocType",
     "doc_view": "List",
     "link_to": "Supplier",
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Purchase Dashboard",
-    "label": "Dashboard",
-    "url": "/app/dashboard-view/Buying",
-    "icon": null,
-    "parent1": "Purchase",
-    "link_type": "Dashboard",
-    "doc_view": "List",
-    "link_to": "Buying",
     "roles": []
-  },
-  {
-    "name": "Purchase Invoice Trends",
-    "label": "Purchase Invoice Trends",
-    "url": "/app/query-report/Purchase Invoice Trends",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Purchase Invoice Trends",
-    "roles": [
-      "Auditor",
-      "Accounts Manager",
-      "Purchase User",
-      "Accounts User",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Sales Invoice Trends",
-    "label": "Sales Invoice Trends",
-    "url": "/app/query-report/Sales Invoice Trends",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Sales Invoice Trends",
-    "roles": [
-      "Accounts Manager",
-      "Accounts User",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Profit and Loss Statement",
-    "label": "Profit and Loss Statement",
-    "url": "/app/query-report/Profit and Loss Statement",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Profit and Loss Statement",
-    "roles": [
-      "Accounts User",
-      "Auditor",
-      "Accounts Manager",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Cash Flow",
-    "label": "Cash Flow",
-    "url": "/app/query-report/Cash Flow",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Cash Flow",
-    "roles": [
-      "Auditor",
-      "Accounts User",
-      "Accounts Manager",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Balance Sheet",
-    "label": "Balance Sheet",
-    "url": "/app/query-report/Balance Sheet",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Balance Sheet",
-    "roles": [
-      "Accounts User",
-      "Accounts Manager",
-      "Auditor",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Supplier Ledger Summary",
-    "label": "Supplier Ledger Summary",
-    "url": "/app/query-report/Supplier Ledger Summary",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Supplier Ledger Summary",
-    "roles": [
-      "Accounts User",
-      "Accounts Manager",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Customer Ledger Summary",
-    "label": "Customer Ledger Summary",
-    "url": "/app/query-report/Customer Ledger Summary",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Customer Ledger Summary",
-    "roles": [
-      "Accounts User",
-      "Accounts Manager",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Accounts Receivable",
-    "label": "Accounts Receivable",
-    "url": "/app/query-report/Accounts Receivable",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Accounts Receivable",
-    "roles": [
-      "Accounts User",
-      "Accounts Manager",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Accounts Payable",
-    "label": "Accounts Payable",
-    "url": "/app/query-report/Accounts Payable",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Accounts Payable",
-    "roles": [
-      "Accounts Manager",
-      "Purchase User",
-      "Auditor",
-      "Accounts User",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Trial Balance (Simple)",
-    "label": "Trial Balance (Simple)",
-    "url": "/app/query-report/Trial Balance (Simple)",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "Trial Balance (Simple)",
-    "roles": [
-      "Auditor",
-      "Accounts User",
-      "Accounts Manager",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "General Ledger",
-    "label": "General Ledger",
-    "url": "/app/query-report/General Ledger",
-    "icon": null,
-    "parent1": "Reports",
-    "link_type": "Report",
-    "doc_view": "List",
-    "link_to": "General Ledger",
-    "roles": [
-      "Accounts User",
-      "Accounts Manager",
-      "Auditor",
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Reports",
-    "label": "Reports",
-    "url": "#",
-    "icon": null,
-    "parent1": null,
-    "link_type": "",
-    "doc_view": "List",
-    "link_to": null,
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Terms and Conditions",
-    "label": "Terms and Conditions",
-    "url": "/app/terms-and-conditions/view/list",
-    "icon": null,
-    "parent1": "Master",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Terms and Conditions",
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Journal Entry Template",
-    "label": "Journal Entry Template",
-    "url": "/app/journal-entry-template/view/list",
-    "icon": null,
-    "parent1": "Master",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Journal Entry Template",
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Fiscal Year",
-    "label": "Fiscal Year",
-    "url": "/app/fiscal-year/view/list",
-    "icon": null,
-    "parent1": "Master",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Fiscal Year",
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Master",
-    "label": "Master",
-    "url": "#",
-    "icon": null,
-    "parent1": null,
-    "link_type": "",
-    "doc_view": "List",
-    "link_to": null,
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Purchase",
-    "label": "Purchase",
-    "url": "#",
-    "icon": null,
-    "parent1": null,
-    "link_type": "",
-    "doc_view": "List",
-    "link_to": null,
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Sales",
-    "label": "Sales",
-    "url": "#",
-    "icon": null,
-    "parent1": null,
-    "link_type": "",
-    "doc_view": "List",
-    "link_to": null,
-    "roles": [
-      "Administrator"
-    ]
-  },
-  {
-    "name": "Accounts",
-    "label": "Dashboard",
-    "url": "/app/dashboard-view/Accounts",
-    "icon": null,
-    "parent1": "Accounting",
-    "link_type": "Dashboard",
-    "doc_view": "List",
-    "link_to": "Accounts",
-    "roles": [
-      "Administrator"
-    ]
   },
   {
     "name": "Purchase Invoice",
     "label": "Purchase Invoice",
     "url": "/app/purchase-invoice/view/list",
     "icon": null,
-    "parent1": "Purchase",
+    "parent1": "Purchase Management",
     "link_type": "DocType",
     "doc_view": "List",
     "link_to": "Purchase Invoice",
-    "roles": [
-      "Administrator"
-    ]
+    "roles": []
   },
   {
-    "name": "Sales Invoice",
-    "label": "Sales Invoice",
-    "url": "/app/sales-invoice/view/list",
+    "name": "Expense Claim",
+    "label": "Expense Claim",
+    "url": "/app/expense-claim/view/list",
     "icon": null,
-    "parent1": "Sales",
+    "parent1": "HR Management",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Sales Invoice",
-    "roles": [
-      "Administrator"
-    ]
+    "link_to": "Expense Claim",
+    "roles": []
   },
   {
-    "name": "Payment Entry",
-    "label": "Payment Entry",
-    "url": "/app/payment-entry/view/list",
+    "name": "User",
+    "label": "User",
+    "url": "/app/user/view/list",
     "icon": null,
-    "parent1": "Accounting",
+    "parent1": "Master",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Payment Entry",
-    "roles": [
-      "Administrator"
-    ]
+    "link_to": "User",
+    "roles": []
   },
   {
-    "name": "Journal Entry",
-    "label": "Journal Entry",
-    "url": "/app/journal-entry/view/list",
+    "name": "Role",
+    "label": "Role",
+    "url": "/app/role/view/list",
     "icon": null,
-    "parent1": "Accounting",
+    "parent1": "Master",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Journal Entry",
-    "roles": [
-      "Administrator"
-    ]
+    "link_to": "Role",
+    "roles": []
   },
   {
-    "name": "Account",
-    "label": "Chart of Accounts",
-    "url": "/app/account/view/list",
+    "name": "Role Profile",
+    "label": "Role Profile",
+    "url": "/app/role-profile/view/list",
     "icon": null,
-    "parent1": "Accounting",
+    "parent1": "Master",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Account",
-    "roles": [
-      "Administrator"
-    ]
+    "link_to": "Role Profile",
+    "roles": []
   },
   {
-    "name": "Accounting",
-    "label": "Accounting",
-    "url": "#",
+    "name": "Permission Manager",
+    "label": "Permission Manager",
+    "url": "/app/permission-manager",
+    "icon": null,
+    "parent1": "Master",
+    "link_type": "Page",
+    "doc_view": "List",
+    "link_to": "permission-manager",
+    "roles": []
+  },
+  {
+    "name": "Loan Dashboard",
+    "label": "Loan Dashboard",
+    "url": "/app/dashboard-view/Loan Dashboard",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "Dashboard",
+    "doc_view": "List",
+    "link_to": "Loan Dashboard",
+    "roles": []
+  },
+  {
+    "name": "Payroll",
+    "label": "Payroll",
+    "url": null,
     "icon": null,
     "parent1": null,
     "link_type": "",
     "doc_view": "List",
     "link_to": null,
-    "roles": [
-      "Administrator"
-    ]
+    "roles": []
+  },
+  {
+    "name": "Branch",
+    "label": "Branch",
+    "url": "/app/branch/view/list",
+    "icon": null,
+    "parent1": null,
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Branch",
+    "roles": []
+  },
+  {
+    "name": "HR Management",
+    "label": "HR Management",
+    "url": null,
+    "icon": null,
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": []
+  },
+  {
+    "name": "Attendance",
+    "label": "Attendance",
+    "url": null,
+    "icon": null,
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": []
+  },
+  {
+    "name": "Leaves",
+    "label": "Leaves",
+    "url": null,
+    "icon": null,
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": []
+  },
+  {
+    "name": "Loan",
+    "label": "Loan",
+    "url": null,
+    "icon": null,
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": []
+  },
+  {
+    "name": "Purchase Management",
+    "label": "Purchase Management",
+    "url": null,
+    "icon": null,
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": []
+  },
+  {
+    "name": "Master",
+    "label": "Master",
+    "url": null,
+    "icon": null,
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": []
   }
 ]
