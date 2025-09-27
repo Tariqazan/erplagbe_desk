@@ -1,5 +1,16 @@
 [
   {
+    "name": "Selling",
+    "label": "Dashboard",
+    "url": "/app/dashboard-view/Selling",
+    "icon": null,
+    "parent1": null,
+    "link_type": "Dashboard",
+    "doc_view": "List",
+    "link_to": "Selling",
+    "roles": []
+  },
+  {
     "name": "Roaster",
     "label": "Roaster",
     "url": "/hr/roster/",
