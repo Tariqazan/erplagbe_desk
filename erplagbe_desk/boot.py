@@ -14,7 +14,7 @@ def boot_session(bootinfo):
     sidebar_pages = frappe.get_all(
         "Sidebar Pages",
         fields=["name", "label", "url", "icon", "parent1", "serial"],
-        order_by="serial desc",
+        order_by="serial asc",
     )
 
     filtered_pages = []
