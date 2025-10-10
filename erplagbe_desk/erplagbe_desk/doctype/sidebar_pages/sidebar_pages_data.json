@@ -1,68 +1,428 @@
 [
   {
-    "name": "Dashboard",
-    "label": "Dashboard",
-    "url": "/app/dashboard-view/Selling",
+    "name": "Supplier Ledger Summary",
+    "label": "Supplier Ledger Summary",
+    "url": "/app/query-report/Supplier Ledger Summary",
     "icon": null,
-    "parent1": null,
-    "link_type": "Dashboard",
+    "parent1": "Reports",
+    "link_type": "Report",
     "doc_view": "List",
-    "link_to": "Selling",
-    "roles": []
+    "link_to": "Supplier Ledger Summary",
+    "roles": [
+      "Central Branch Manager",
+      "Accounts Manager",
+      "Accounts User"
+    ]
+  },
+  {
+    "name": "Customer Ledger Summary",
+    "label": "Customer Ledger Summary",
+    "url": "/app/query-report/Customer Ledger Summary",
+    "icon": null,
+    "parent1": "Reports",
+    "link_type": "Report",
+    "doc_view": "List",
+    "link_to": "Customer Ledger Summary",
+    "roles": [
+      "Central Branch Manager",
+      "Accounts User",
+      "Accounts Manager"
+    ]
+  },
+  {
+    "name": "Purchase Invoice Trends",
+    "label": "Purchase Invoice Trends",
+    "url": "/app/query-report/Purchase Invoice Trends",
+    "icon": null,
+    "parent1": "Reports",
+    "link_type": "Report",
+    "doc_view": "List",
+    "link_to": "Purchase Invoice Trends",
+    "roles": [
+      "Central Branch Manager",
+      "Accounts Manager",
+      "Purchase User",
+      "Accounts User",
+      "Auditor"
+    ]
+  },
+  {
+    "name": "Sales Invoice Trends",
+    "label": "Sales Invoice Trends",
+    "url": "/app/query-report/Sales Invoice Trends",
+    "icon": null,
+    "parent1": "Reports",
+    "link_type": "Report",
+    "doc_view": "List",
+    "link_to": "Sales Invoice Trends",
+    "roles": [
+      "Central Branch Manager",
+      "Accounts User",
+      "Accounts Manager"
+    ]
+  },
+  {
+    "name": "Profit and Loss Statement",
+    "label": "Profit and Loss Statement",
+    "url": "/app/query-report/Profit and Loss Statement",
+    "icon": null,
+    "parent1": "Reports",
+    "link_type": "Report",
+    "doc_view": "List",
+    "link_to": "Profit and Loss Statement",
+    "roles": [
+      "Central Branch Manager",
+      "Accounts Manager",
+      "Auditor",
+      "Accounts User"
+    ]
+  },
+  {
+    "name": "Balance Sheet",
+    "label": "Balance Sheet",
+    "url": "/app/query-report/Balance Sheet",
+    "icon": null,
+    "parent1": "Reports",
+    "link_type": "Report",
+    "doc_view": "List",
+    "link_to": "Balance Sheet",
+    "roles": [
+      "Central Branch Manager",
+      "Accounts User",
+      "Accounts Manager",
+      "Auditor"
+    ]
+  },
+  {
+    "name": "General Ledger",
+    "label": "General Ledger",
+    "url": "/app/query-report/General Ledger",
+    "icon": null,
+    "parent1": "Reports",
+    "link_type": "Report",
+    "doc_view": "List",
+    "link_to": "General Ledger",
+    "roles": [
+      "Central Branch Manager",
+      "Auditor",
+      "Accounts Manager",
+      "Accounts User"
+    ]
   },
   {
     "name": "Roaster",
     "label": "Roaster",
-    "url": "/hr/roster/",
+    "url": "/hr/roaster",
     "icon": null,
-    "parent1": "Attendance",
+    "parent1": "Shift Management",
     "link_type": "",
     "doc_view": "List",
     "link_to": null,
-    "roles": []
+    "roles": [
+      "Branch User",
+      "Central Branch Manager",
+      "Branch Manager"
+    ]
   },
   {
-    "name": "Salary Structure",
-    "label": "Salary Structure",
-    "url": "/app/salary-structure/view/list",
+    "name": "Payment Entry",
+    "label": "Payment Entry",
+    "url": "/app/payment-entry/view/list",
     "icon": null,
-    "parent1": "Payroll",
+    "parent1": "Accounts",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Salary Structure",
-    "roles": []
+    "link_to": "Payment Entry",
+    "roles": [
+      "Central Branch Manager",
+      "Branch Manager"
+    ]
   },
   {
-    "name": "Salary Component",
-    "label": "Salary Component",
-    "url": "/app/salary-component/view/list",
+    "name": "Journal Entry",
+    "label": "Journal Entry",
+    "url": "/app/journal-entry/view/list",
     "icon": null,
-    "parent1": "Payroll",
+    "parent1": "Accounts",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Salary Component",
-    "roles": []
+    "link_to": "Journal Entry",
+    "roles": [
+      "Central Branch Manager"
+    ]
   },
   {
-    "name": "Bulk Salary Structure Assignment",
-    "label": "Bulk Salary Structure Assignment",
-    "url": "/app/bulk-salary-structure-assignment",
+    "name": "Accounts",
+    "label": "Accounts",
+    "url": null,
     "icon": null,
-    "parent1": "Payroll",
-    "link_type": "DocType",
+    "parent1": null,
+    "link_type": "",
     "doc_view": "List",
-    "link_to": "Bulk Salary Structure Assignment",
-    "roles": []
+    "link_to": null,
+    "roles": [
+      "Accounts Manager",
+      "Accounts User"
+    ]
   },
   {
-    "name": "Payroll Entry",
-    "label": "Payroll Entry",
-    "url": "/app/payroll-entry/view/list",
+    "name": "Sales Person Commission Summary",
+    "label": "Sales Person Commission Summary",
+    "url": "/app/query-report/Sales Person Commission Summary",
     "icon": null,
-    "parent1": "Payroll",
+    "parent1": "Reports",
+    "link_type": "Report",
+    "doc_view": "List",
+    "link_to": "Sales Person Commission Summary",
+    "roles": [
+      "Branch User",
+      "Branch Manager",
+      "Central Branch Manager",
+      "Maintenance User",
+      "Sales Manager"
+    ]
+  },
+  {
+    "name": "Batch-Wise Balance History",
+    "label": "Batch-Wise Balance History",
+    "url": "/app/query-report/Batch-Wise Balance History",
+    "icon": null,
+    "parent1": "Reports",
+    "link_type": "Report",
+    "doc_view": "List",
+    "link_to": "Batch-Wise Balance History",
+    "roles": [
+      "Branch User",
+      "Branch Manager",
+      "Central Branch Manager",
+      "Stock User",
+      "Accounts Manager"
+    ]
+  },
+  {
+    "name": "Reports",
+    "label": "Reports",
+    "url": null,
+    "icon": null,
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": [
+      "Branch User",
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Sales Person",
+    "label": "Sales Person",
+    "url": "/app/sales-person/view/list",
+    "icon": null,
+    "parent1": "HR Management",
     "link_type": "DocType",
     "doc_view": "List",
-    "link_to": "Payroll Entry",
+    "link_to": "Sales Person",
+    "roles": [
+      "Central Branch Manager",
+      "Branch User",
+      "Branch Manager"
+    ]
+  },
+  {
+    "name": "Expense Claim",
+    "label": "Expense Claim",
+    "url": "/app/expense-claim/view/list",
+    "icon": null,
+    "parent1": "HR Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Expense Claim",
+    "roles": [
+      "Central Branch Manager",
+      "Branch User",
+      "Branch Manager"
+    ]
+  },
+  {
+    "name": "Sales Invoice",
+    "label": "Sales Invoice",
+    "url": "/app/sales-invoice/view/list",
+    "icon": null,
+    "parent1": "Sales Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Sales Invoice",
+    "roles": [
+      "Branch User",
+      "Branch Manager"
+    ]
+  },
+  {
+    "name": "Customer",
+    "label": "Customer",
+    "url": "/app/customer/view/list",
+    "icon": null,
+    "parent1": "Sales Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Customer",
+    "roles": [
+      "Branch User",
+      "Branch Manager"
+    ]
+  },
+  {
+    "name": "Sales Management",
+    "label": "Sales Management",
+    "url": null,
+    "icon": null,
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": [
+      "Branch User",
+      "Branch Manager"
+    ]
+  },
+  {
+    "name": "Purchase Invoice",
+    "label": "Purchase Invoice",
+    "url": "/app/purchase-invoice/view/list",
+    "icon": null,
+    "parent1": "Purchase Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Purchase Invoice",
+    "roles": [
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Supplier",
+    "label": "Supplier",
+    "url": "/app/supplier/view/list",
+    "icon": null,
+    "parent1": "Purchase Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Supplier",
+    "roles": [
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Item",
+    "label": "Item",
+    "url": "/app/item/view/list",
+    "icon": null,
+    "parent1": "Purchase Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Item",
+    "roles": [
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Purchase Management",
+    "label": "Purchase Management",
+    "url": null,
+    "icon": "buying",
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": [
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Loan Product",
+    "label": "Loan Product",
+    "url": "/app/loan-product/view/list",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Loan Product",
+    "roles": [
+      "Central Branch Manager",
+      "Branch User",
+      "Branch Manager"
+    ]
+  },
+  {
+    "name": "Loan Repayment",
+    "label": "Loan Repayment",
+    "url": "/app/loan-repayment/view/list",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Loan Repayment",
+    "roles": [
+      "Central Branch Manager",
+      "Branch User",
+      "Branch Manager"
+    ]
+  },
+  {
+    "name": "Loan Disbursement",
+    "label": "Loan Disbursement",
+    "url": "/app/loan-disbursement/view/list",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Loan Disbursement",
+    "roles": [
+      "Central Branch Manager",
+      "Branch User",
+      "Branch Manager"
+    ]
+  },
+  {
+    "name": "Loans",
+    "label": "Loans",
+    "url": "/app/loan/view/list",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Loan",
+    "roles": [
+      "Central Branch Manager",
+      "Branch User",
+      "Branch Manager",
+      "Loan Manager"
+    ]
+  },
+  {
+    "name": "Loan Application",
+    "label": "Loan Application",
+    "url": "/app/loan-application/view/list",
+    "icon": null,
+    "parent1": "Loan",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Loan Application",
+    "roles": [
+      "Central Branch Manager",
+      "Branch User",
+      "Branch Manager"
+    ]
+  },
+  {
+    "name": "Loan",
+    "label": "Loan",
+    "url": null,
+    "icon": "loan",
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
     "roles": []
   },
   {
@@ -74,6 +434,245 @@
     "link_type": "DocType",
     "doc_view": "List",
     "link_to": "Salary Slip",
+    "roles": [
+      "Branch User",
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Payroll Entry",
+    "label": "Payroll Entry",
+    "url": "/app/payroll-entry/view/list",
+    "icon": null,
+    "parent1": "Payroll",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Payroll Entry",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Salary Structure",
+    "label": "Salary Structure",
+    "url": "/app/salary-structure/view/list",
+    "icon": null,
+    "parent1": "Payroll",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Salary Structure",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Salary Component",
+    "label": "Salary Component",
+    "url": "/app/salary-component/view/list",
+    "icon": null,
+    "parent1": "Payroll",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Salary Component",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Payroll",
+    "label": "Payroll",
+    "url": null,
+    "icon": "accounting",
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": []
+  },
+  {
+    "name": "Shift Type",
+    "label": "Shift Type",
+    "url": "/app/shift-type/view/list",
+    "icon": null,
+    "parent1": "Shift Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Shift Type",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Shift Assignment",
+    "label": "Shift Assignment",
+    "url": "/app/shift-assignment/view/list",
+    "icon": null,
+    "parent1": "Shift Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Shift Assignment",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Shift Assignment Tool",
+    "label": "Shift Assignment Tool",
+    "url": "/app/shift-assignment-tool",
+    "icon": null,
+    "parent1": "Shift Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Shift Assignment Tool",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Shift Location",
+    "label": "Shift Location",
+    "url": "/app/shift-location/view/list",
+    "icon": null,
+    "parent1": "Shift Management",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Shift Location",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Shift Management",
+    "label": "Shift Management",
+    "url": null,
+    "icon": "share",
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
+    "roles": []
+  },
+  {
+    "name": "Employee Leave Balance Summary",
+    "label": "Employee Leave Balance Summary",
+    "url": "/app/query-report/Employee Leave Balance Summary",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "Report",
+    "doc_view": "List",
+    "link_to": "Employee Leave Balance Summary",
+    "roles": [
+      "Branch User",
+      "Branch Manager",
+      "Central Branch Manager",
+      "HR User",
+      "HR Manager",
+      "Leave Approver",
+      "Employee"
+    ]
+  },
+  {
+    "name": "Leave Application",
+    "label": "Leave Application",
+    "url": "/app/leave-application/view/list",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Leave Application",
+    "roles": [
+      "Branch User",
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Leave Allocation",
+    "label": "Leave Allocation",
+    "url": "/app/leave-allocation/view/list",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Leave Allocation",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Holiday List",
+    "label": "Holiday List",
+    "url": "/app/holiday-list/view/list",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Holiday List",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Leave Policy Assignment",
+    "label": "Leave Policy Assignment",
+    "url": "/app/leave-policy-assignment/view/list",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Leave Policy Assignment",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Leave Policy",
+    "label": "Leave Policy",
+    "url": "/app/leave-policy/view/list",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Leave Policy",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Leave Type",
+    "label": "Leave Type",
+    "url": "/app/leave-type/view/list",
+    "icon": null,
+    "parent1": "Leaves",
+    "link_type": "DocType",
+    "doc_view": "List",
+    "link_to": "Leave Type",
+    "roles": [
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
+  },
+  {
+    "name": "Leaves",
+    "label": "Leaves",
+    "url": null,
+    "icon": "file",
+    "parent1": null,
+    "link_type": "",
+    "doc_view": "List",
+    "link_to": null,
     "roles": []
   },
   {
@@ -85,325 +684,51 @@
     "link_type": "DocType",
     "doc_view": "List",
     "link_to": "Employee",
-    "roles": []
-  },
-  {
-    "name": "Employee Attendance Tool",
-    "label": "Employee Attendance Tool",
-    "url": "/app/employee-attendance-tool",
-    "icon": null,
-    "parent1": "Attendance",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Employee Attendance Tool",
-    "roles": []
-  },
-  {
-    "name": "Attendance List",
-    "label": "Attendance List",
-    "url": "/app/attendance/view/list",
-    "icon": null,
-    "parent1": "Attendance",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Attendance",
-    "roles": []
-  },
-  {
-    "name": "Employee Checkin",
-    "label": "Employee Checkin",
-    "url": "/app/employee-checkin/view/list",
-    "icon": null,
-    "parent1": "Attendance",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Employee Checkin",
-    "roles": []
-  },
-  {
-    "name": "Shift Assignment Tool",
-    "label": "Shift Assignment Tool",
-    "url": "/app/shift-assignment-tool",
-    "icon": null,
-    "parent1": "Attendance",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Shift Assignment Tool",
-    "roles": []
-  },
-  {
-    "name": "Shift Assignment",
-    "label": "Shift Assignment",
-    "url": "/app/shift-assignment/view/list",
-    "icon": null,
-    "parent1": "Attendance",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Shift Assignment",
-    "roles": []
-  },
-  {
-    "name": "Leave Application",
-    "label": "Leave Application",
-    "url": "/app/leave-application/view/list",
-    "icon": null,
-    "parent1": "Leaves",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Leave Application",
-    "roles": []
-  },
-  {
-    "name": "Leave Allocation",
-    "label": "Leave Allocation",
-    "url": "/app/leave-allocation/view/list",
-    "icon": null,
-    "parent1": "Leaves",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Leave Allocation",
-    "roles": []
-  },
-  {
-    "name": "Holiday List",
-    "label": "Holiday List",
-    "url": "/app/holiday-list/view/list",
-    "icon": null,
-    "parent1": "Leaves",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Holiday List",
-    "roles": []
-  },
-  {
-    "name": "Loan Application",
-    "label": "Loan Application",
-    "url": "/app/loan-application/view/list",
-    "icon": null,
-    "parent1": "Loan",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Loan Application",
-    "roles": []
-  },
-  {
-    "name": "Loan Disbursement",
-    "label": "Loan Disbursement",
-    "url": "/app/loan-disbursement/view/list",
-    "icon": null,
-    "parent1": "Loan",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Loan Disbursement",
-    "roles": []
-  },
-  {
-    "name": "Loan Repayment",
-    "label": "Loan Repayment",
-    "url": "/app/loan-repayment/view/list",
-    "icon": null,
-    "parent1": "Loan",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Loan Repayment",
-    "roles": []
-  },
-  {
-    "name": "Loan List",
-    "label": "Loan List",
-    "url": "/app/loan/view/list",
-    "icon": null,
-    "parent1": "Loan",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Loan",
-    "roles": []
-  },
-  {
-    "name": "Item",
-    "label": "Item",
-    "url": "/app/item/view/list",
-    "icon": null,
-    "parent1": "Purchase Management",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Item",
-    "roles": []
-  },
-  {
-    "name": "Supplier",
-    "label": "Supplier",
-    "url": "/app/supplier/view/list",
-    "icon": null,
-    "parent1": "Purchase Management",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Supplier",
-    "roles": []
-  },
-  {
-    "name": "Purchase Invoice",
-    "label": "Purchase Invoice",
-    "url": "/app/purchase-invoice/view/list",
-    "icon": null,
-    "parent1": "Purchase Management",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Purchase Invoice",
-    "roles": []
-  },
-  {
-    "name": "Expense Claim",
-    "label": "Expense Claim",
-    "url": "/app/expense-claim/view/list",
-    "icon": null,
-    "parent1": "HR Management",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Expense Claim",
-    "roles": []
-  },
-  {
-    "name": "User",
-    "label": "User",
-    "url": "/app/user/view/list",
-    "icon": null,
-    "parent1": "Master",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "User",
-    "roles": []
-  },
-  {
-    "name": "Role",
-    "label": "Role",
-    "url": "/app/role/view/list",
-    "icon": null,
-    "parent1": "Master",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Role",
-    "roles": []
-  },
-  {
-    "name": "Role Profile",
-    "label": "Role Profile",
-    "url": "/app/role-profile/view/list",
-    "icon": null,
-    "parent1": "Master",
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Role Profile",
-    "roles": []
-  },
-  {
-    "name": "Permission Manager",
-    "label": "Permission Manager",
-    "url": "/app/permission-manager",
-    "icon": null,
-    "parent1": "Master",
-    "link_type": "Page",
-    "doc_view": "List",
-    "link_to": "permission-manager",
-    "roles": []
-  },
-  {
-    "name": "Loan Dashboard",
-    "label": "Loan Dashboard",
-    "url": "/app/dashboard-view/Loan Dashboard",
-    "icon": null,
-    "parent1": "Loan",
-    "link_type": "Dashboard",
-    "doc_view": "List",
-    "link_to": "Loan Dashboard",
-    "roles": []
-  },
-  {
-    "name": "Payroll",
-    "label": "Payroll",
-    "url": null,
-    "icon": null,
-    "parent1": null,
-    "link_type": "",
-    "doc_view": "List",
-    "link_to": null,
-    "roles": []
-  },
-  {
-    "name": "Branch",
-    "label": "Branch",
-    "url": "/app/branch/view/list",
-    "icon": null,
-    "parent1": null,
-    "link_type": "DocType",
-    "doc_view": "List",
-    "link_to": "Branch",
-    "roles": []
+    "roles": [
+      "Branch User",
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
   },
   {
     "name": "HR Management",
     "label": "HR Management",
     "url": null,
-    "icon": null,
+    "icon": "hr",
     "parent1": null,
     "link_type": "",
     "doc_view": "List",
     "link_to": null,
-    "roles": []
+    "roles": [
+      "Branch User",
+      "Branch Manager",
+      "Central Branch Manager"
+    ]
   },
   {
-    "name": "Attendance",
-    "label": "Attendance",
-    "url": null,
-    "icon": null,
+    "name": "Branch",
+    "label": "Branch",
+    "url": "/app/branch/view/list",
+    "icon": "retail",
     "parent1": null,
-    "link_type": "",
+    "link_type": "DocType",
     "doc_view": "List",
-    "link_to": null,
-    "roles": []
+    "link_to": "Branch",
+    "roles": [
+      "Central Branch Manager"
+    ]
   },
   {
-    "name": "Leaves",
-    "label": "Leaves",
-    "url": null,
+    "name": "Dashboard",
+    "label": "Dashboard",
+    "url": "/app/dashboard",
     "icon": null,
     "parent1": null,
     "link_type": "",
     "doc_view": "List",
     "link_to": null,
-    "roles": []
-  },
-  {
-    "name": "Loan",
-    "label": "Loan",
-    "url": null,
-    "icon": null,
-    "parent1": null,
-    "link_type": "",
-    "doc_view": "List",
-    "link_to": null,
-    "roles": []
-  },
-  {
-    "name": "Purchase Management",
-    "label": "Purchase Management",
-    "url": null,
-    "icon": null,
-    "parent1": null,
-    "link_type": "",
-    "doc_view": "List",
-    "link_to": null,
-    "roles": []
-  },
-  {
-    "name": "Master",
-    "label": "Master",
-    "url": null,
-    "icon": null,
-    "parent1": null,
-    "link_type": "",
-    "doc_view": "List",
-    "link_to": null,
-    "roles": []
+    "roles": [
+      "Central Branch Manager"
+    ]
   }
 ]

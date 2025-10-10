@@ -1,0 +1,10 @@
+#navbar-breadcrumbs,
+form[role="search"] {
+	display: none !important;
+}
+
+.nav-item.dropdown.dropdown-help,
+.nav-item.dropdown-help .dropdown-toggle,
+.dropdown-help {
+	display: none !important;
+}

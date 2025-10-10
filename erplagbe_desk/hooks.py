@@ -25,7 +25,7 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/erplagbe_desk/css/erplagbe_desk.css"
+app_include_css = ["/assets/erplagbe_desk/css/styles.css"]
 app_include_js = ["/assets/erplagbe_desk/js/sidebar.js"]
 
 # include js, css files in header of web template
